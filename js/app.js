@@ -1745,6 +1745,7 @@ function showView(name) {
 $$(".nav-btn").forEach((b) =>
   b.addEventListener("click", () => showView(b.dataset.view)),
 );
+$("#btnHome").addEventListener("click", () => showView("home"));
 
 $("#heroSearch").addEventListener("click", () => {
   showView("search");

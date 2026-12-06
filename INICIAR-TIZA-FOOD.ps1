@@ -18,7 +18,7 @@ if (Test-TizaHealth) {
 $occupied = Get-NetTCPConnection -LocalPort $port -State Listen -ErrorAction SilentlyContinue
 if ($occupied) { throw "El puerto $port está ocupado por otro programa. Cierra ese programa e intenta de nuevo." }
 New-Item -ItemType Directory -Path (Join-Path $project 'data') -Force | Out-Null
-$process = Start-Process -FilePath $node -ArgumentList @((Join-Path $project 'server.js')) -WorkingDirectory $project -WindowStyle Hidden -RedirectStandardOutput $stdout -RedirectStandardError $stderr -PassThru
+$process = Start-Process -FilePath $node -ArgumentList 'server.js' -WorkingDirectory $project -WindowStyle Hidden -RedirectStandardOutput $stdout -RedirectStandardError $stderr -PassThru
 for ($attempt = 0; $attempt -lt 20; $attempt++) {
   Start-Sleep -Milliseconds 250
   if (Test-TizaHealth) {

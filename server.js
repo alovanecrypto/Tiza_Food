@@ -510,7 +510,7 @@ function serveStatic(req, res, url) {
     p === "/css/styles.css" ||
     (script && PUBLIC_SCRIPTS.has(script[1])) ||
     /^\/img\/[\p{L}\p{N}_ .-]+\.(?:png|jpg|jpeg|webp|gif|svg|ico)$/iu.test(p) ||
-    /^\/audio\/[\w .-]+\.mp3$/iu.test(p);
+    /^\/audio\/(?:audio\/)?[\w .-]+\.mp3$/iu.test(p);
   if (!["GET", "HEAD"].includes(req.method) || !publicAsset) {
     res.writeHead(404);
     return res.end("No encontrado");

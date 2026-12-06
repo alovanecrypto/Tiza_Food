@@ -30,11 +30,11 @@
       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
       crossorigin=""
     />
-    <link rel="stylesheet" href="css/styles.css?v=20261113-delivery-qr" />
+    <link rel="stylesheet" href="css/styles.css?v=20261205-mobile-layout" />
   </head>
   <body>
     <audio id="bgMusic" loop preload="auto" playsinline>
-      <source src="audio/Cooking-And-Food-AlexGuz.mp3" type="audio/mpeg" />
+      <source src="audio/audio/Cooking-And-Food-AlexGuz.mp3" type="audio/mpeg" />
     </audio>
 
     <!-- ========== PANTALLA DE INICIO (LOGO ANIMADO) ========== -->
@@ -866,7 +866,7 @@
       <p id="restaurantStatus" class="restaurant-status" role="status"></p>
 
       <header class="topbar">
-        <div class="brand">
+        <button id="btnHome" class="brand" type="button" aria-label="Tiza Food, volver al inicio">
           <svg class="brand-logo" viewBox="0 0 100 100" aria-hidden="true">
             <rect width="100" height="100" rx="22" fill="#d62828" />
             <ellipse
@@ -900,7 +900,7 @@
             />
           </svg>
           <span class="brand-name">Tiza Food</span>
-        </div>
+        </button>
         <div class="top-actions">
           <button
             id="btnNotifications"
@@ -3195,12 +3195,10 @@
       class="cookie-notice hidden"
       aria-labelledby="cookieTitle"
     >
-      <h3 id="cookieTitle">Cookies y almacenamiento</h3>
+      <h3 id="cookieTitle">Preferencias de cookies</h3>
       <p>
-        Usamos almacenamiento necesario para tus pedidos y tu acceso. Con el
-        servidor también usamos una cookie de sesión. Actualmente no usamos
-        cookies de publicidad ni analítica. Puedes rechazar las opcionales y
-        seguir usando la app.
+        Usamos cookies para tu sesión y tus pedidos.
+        Puedes rechazar las opcionales.
       </p>
       <div>
         <button id="cookieReject" type="button" class="btn btn-ghost">
@@ -3212,7 +3210,7 @@
     </aside>
     <div class="cookie-settings">
       <button id="cookieSettings" type="button" class="link-btn">
-        Preferencias de cookies</button
+        Cookies</button
       ><span id="cookieChoiceStatus" class="muted" role="status"></span>
       <a
         class="privacy-settings-link"
@@ -3238,7 +3236,7 @@
     <script src="js/review-moderation.js?v=20261103-captcha-actions"></script>
     <script src="js/review-safety-ui.js?v=20261030-security"></script>
     <script src="js/carousels.js?v=20261101-continuous"></script>
-    <script src="js/app.js?v=20261113-terms-ticket"></script>
+    <script src="js/app.js?v=20261205-home-link"></script>
     <script src="js/support-ui.js?v=20261103-handoff-codes"></script>
     <script src="js/admin.js?v=20261113-delivery-qr"></script>
     <script src="js/help.js?v=20261027-org"></script>
