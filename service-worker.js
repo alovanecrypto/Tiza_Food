@@ -1,4 +1,4 @@
-const CACHE = "tiza-food-shell-v1";
+const CACHE = "tiza-food-shell-v2";
 const SHELL = [
   "/",
   "/index.html",
@@ -6,6 +6,10 @@ const SHELL = [
   "/js/server-entry.js",
   "/manifest.webmanifest",
   "/img/tiza-food-icon.svg",
+  "/img/tiza-food-icon-192.png",
+  "/img/tiza-food-icon-512.png",
+  "/img/tiza-food-icon-maskable-512.png",
+  "/img/tiza-food-icon-ios.png",
 ];
 
 self.addEventListener("install", (event) => {

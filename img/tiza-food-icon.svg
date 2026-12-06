@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
   <title>Tiza Food</title>
-  <rect width="512" height="512" rx="112" fill="#d62828"/>
-  <path d="M82 407c100-98 233-135 348-101" fill="none" stroke="#ffb703" stroke-width="22" stroke-linecap="round"/>
-  <circle cx="116" cy="392" r="15" fill="#ffb703"/>
-  <text x="256" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="178" font-weight="800" fill="#fff">TF</text>
+  <rect width="512" height="512" rx="112" fill="#a81c24"/>
+  <circle cx="256" cy="256" r="174" fill="#c5232b"/>
+  <path d="M137 226c0-44 48-81 119-81s119 37 119 81c0 7-6 12-13 12H150c-7 0-13-5-13-12Z" fill="#ffbf48"/>
+  <path d="m204 203 13-8m37-12 13 7m33 16 13-8" fill="none" stroke="#fff3d6" stroke-width="10" stroke-linecap="round"/>
+  <rect x="137" y="255" width="238" height="28" rx="14" fill="#481b18"/>
+  <path d="M150 269h212" fill="none" stroke="#ffdd77" stroke-width="8" stroke-linecap="round"/>
+  <path d="M137 313c0-7 6-12 13-12h212c7 0 13 5 13 12 0 27-19 48-47 48H184c-28 0-47-21-47-48Z" fill="#ffbf48"/>
 </svg>
