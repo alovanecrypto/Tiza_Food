@@ -112,9 +112,11 @@
     if (!document.hidden) checkDeadline();
   });
   const banner = document.getElementById("cookieNotice"),
+    controls = document.getElementById("cookieControls"),
     status = document.getElementById("cookieChoiceStatus");
   function label() {
     const value = localStorage.getItem(choice);
+    controls.classList.toggle("hidden", value === "accepted");
     status.textContent =
       value === "accepted"
         ? "Preferencias aceptadas."
